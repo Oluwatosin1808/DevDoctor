@@ -15,7 +15,7 @@ export const SITE = {
   description:
     "cDoc reads your project, surfaces configuration, dependency, environment and security signals, and shows what needs attention — without uploading your source code.",
   /** Production origin — feeds canonical, Open Graph, and sitemap URLs. */
-  url: "https://web-five-sigma-66.vercel.app",
+  url: "https://c-doc.vercel.app",
   locale: "en_US",
   year: 2026,
 } as const;
